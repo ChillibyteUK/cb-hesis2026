@@ -14,6 +14,10 @@
 			"type": "string",
 			"default": ""
 		},
+		"layout": {
+			"type": "string",
+			"default": "Carousel"
+		},
 		"limit": {
 			"type": "number",
 			"default": 6

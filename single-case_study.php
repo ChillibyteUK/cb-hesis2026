@@ -2,8 +2,9 @@
 /**
  * Single Case Study template.
  *
- * Hero from the featured image with the sector kicker and service tags,
- * then the block-built content.
+ * Hero from the featured image with the sector kicker, the strapline (the
+ * post excerpt, when one is written) and the service tags as chips, then the
+ * block-built content.
  *
  * @package cb-hesis2026
  */
@@ -41,9 +42,22 @@ while ( have_posts() ) {
 				?>
 				<h1 class="hero__title"><?php the_title(); ?></h1>
 				<?php
+				if ( has_excerpt() ) {
+					?>
+				<p class="hero__intro"><?php echo esc_html( get_the_excerpt() ); ?></p>
+					<?php
+				}
 				if ( $cb_hesis2026_meta ) {
 					?>
-				<p class="hero__intro"><?php echo esc_html( implode( ' · ', $cb_hesis2026_meta ) ); ?></p>
+				<ul class="hero__tags">
+					<?php
+					foreach ( $cb_hesis2026_meta as $cb_hesis2026_tag ) {
+						?>
+					<li><?php echo esc_html( $cb_hesis2026_tag ); ?></li>
+						<?php
+					}
+					?>
+				</ul>
 					<?php
 				}
 				?>

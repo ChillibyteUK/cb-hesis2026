@@ -107,3 +107,22 @@
 		margin-inline: 0 auto;
 	}
 }
+
+/* No main image: a centred text band on a tint, with the opening paragraph
+   set as a lede. Used for the results of a case study. */
+.image-text--text-only {
+	background: var(--col-grey-50);
+
+	& .image-text__copy {
+		max-width: 46rem;
+		margin-inline: auto;
+		text-align: center;
+	}
+
+	& .prose > p:first-child {
+		color: var(--col-ink);
+		font-size: var(--fs-lede);
+		font-weight: var(--fw-500);
+		line-height: 1.5;
+	}
+}

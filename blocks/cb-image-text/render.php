@@ -4,7 +4,8 @@
  *
  * Copy on one side, a circular photo on the other with up to two smaller
  * overlapping circles and a rotating ring of orange dots. Used for the About
- * teaser.
+ * teaser. With no main image it becomes a centred text band on a tint, e.g.
+ * the results of a case study.
  *
  * @package cb-hesis2026
  */
@@ -20,12 +21,12 @@ $third_id     = absint( $attributes['thirdImageId'] ?? 0 );
 $position     = 'Left' === ( $attributes['imagePosition'] ?? 'Right' ) ? 'left' : 'right';
 $dot_ring     = ! empty( $attributes['dotRing'] );
 
-$wrapper_attributes = get_block_wrapper_attributes( array( 'class' => 'image-text section image-text--image-' . $position ) );
+$wrapper_attributes = get_block_wrapper_attributes( array( 'class' => 'image-text section ' . ( $image_id ? 'image-text--image-' . $position : 'image-text--text-only' ) ) );
 ?>
 <section <?php echo $wrapper_attributes; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() already escapes. ?>>
 	<div class="container">
 		<div class="row align-items-center gap-5">
-			<div class="col-12 col-lg-6 image-text__copy-col">
+			<div class="col-12<?php echo $image_id ? ' col-lg-6' : ''; ?> image-text__copy-col">
 				<div class="image-text__copy fade-in">
 					<?php
 					if ( $kicker ) {

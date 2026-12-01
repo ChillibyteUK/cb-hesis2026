@@ -218,6 +218,26 @@
 	margin-top: auto;
 }
 
+/* Grid layout, for the Case Studies index page. auto-fill (not auto-fit) so a
+   lone card on the last row stays one column wide instead of stretching. */
+.case-studies__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+	gap: 3rem 1.5rem;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+
+	& > li {
+		display: flex;
+		min-width: 0;
+	}
+
+	& .case-study-card {
+		width: 100%;
+	}
+}
+
 /* --- src/blocks/cb-cta.css --- */
 /* =========================
    CB CTA
@@ -334,6 +354,30 @@
 	line-height: 1.6;
 }
 
+/* Service tags under the title on a single case study. */
+.hero__tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+
+	& li {
+		padding: 0.3rem 0.9rem;
+		border: 1px solid var(--col-orange);
+		border-radius: var(--radius-pill);
+		color: var(--col-white);
+		font-size: var(--fs-caption);
+		font-weight: var(--fw-500);
+		line-height: 1.4;
+	}
+}
+
+.hero__intro:has(+ .hero__tags) {
+	margin-bottom: 1.5rem;
+}
+
 /* --- src/blocks/cb-image-text.css --- */
 /* =========================
    CB IMAGE TEXT
@@ -442,6 +486,25 @@
 
 	.image-text--image-left .image-text__media {
 		margin-inline: 0 auto;
+	}
+}
+
+/* No main image: a centred text band on a tint, with the opening paragraph
+   set as a lede. Used for the results of a case study. */
+.image-text--text-only {
+	background: var(--col-grey-50);
+
+	& .image-text__copy {
+		max-width: 46rem;
+		margin-inline: auto;
+		text-align: center;
+	}
+
+	& .prose > p:first-child {
+		color: var(--col-ink);
+		font-size: var(--fs-lede);
+		font-weight: var(--fw-500);
+		line-height: 1.5;
 	}
 }
 

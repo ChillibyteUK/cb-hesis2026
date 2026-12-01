@@ -103,3 +103,23 @@
 .case-study-card__cta {
 	margin-top: auto;
 }
+
+/* Grid layout, for the Case Studies index page. auto-fill (not auto-fit) so a
+   lone card on the last row stays one column wide instead of stretching. */
+.case-studies__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+	gap: 3rem 1.5rem;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+
+	& > li {
+		display: flex;
+		min-width: 0;
+	}
+
+	& .case-study-card {
+		width: 100%;
+	}
+}

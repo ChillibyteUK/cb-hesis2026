@@ -71,11 +71,11 @@ Font: Poppins, self-hosted in `fonts/` (400-800), declared in `src/css/typograph
 
 1. **CB Hero** - kicker, heading, intro, two CTAs, background image with focal point, optional bottom curve.
 2. **CB Accreditations** - label + gallery of logos on the charcoal band; marquee when they overflow; carries the white curve into the page.
-3. **CB Image Text** - copy + circular photo with optional second circle and rotating dot ring. Image left/right.
+3. **CB Image Text** - copy + circular photo with optional second circle and rotating dot ring. Image left/right. With no main image it becomes a centred text band on grey with the first paragraph as a lede (used for a case study's results).
 4. **CB Service Tiles** - repeater of tiles (icon slug or image, title, link) in a `.grid`, text link under.
 5. **CB Stats** - repeater of value/label on navy.
 6. **CB Sectors** - photo background, coral curve, cream `<details>` accordion (one open at a time via a shared `name`).
-7. **CB Case Studies** - Swiper of the latest N `case_study` posts.
+7. **CB Case Studies** - the latest N `case_study` posts as a Swiper carousel, or as a grid (Layout: Grid, limit 0 = all) on the Case Studies index page. On a single case study it leaves out the one being read.
 8. **CB Testimonials** - orange band, Swiper of quote cards two-up.
 9. **CB LinkedIn** - Source: *Live feed* reads the cache kept by the
    `cbp-linkedin-feed` plugin (`cbp_linkedin_feed_get_posts()`), falling back
@@ -87,6 +87,17 @@ Added for the About page (9 Nov 2026):
 
 - **CB Timeline** - kicker, heading, intro, repeater of milestones (year, title, description) on a navy band along a rule; vertical on phones.
 - **CB Link Cards** - kicker, heading, intro, repeater of cards (title, text, link) as white cards on grey with an arrow link. Signposting to other pages.
+
+Case studies (1 Dec 2026):
+
+- A single case study (`single-case_study.php`) prints its own short hero:
+  sector as the kicker, title, the post excerpt as a strapline and the service
+  tags as chips. The body is blocks, in this order for Liverpool John Lennon
+  Airport: CB Stats (key numbers), CB Image Text x2 (challenge, solution),
+  CB Image Text with no image (results), CB Case Studies carousel, CB CTA.
+- To add one: Case Studies > Add New, set the featured image (card circle and
+  hero), excerpt, Sector and Service tags, then build the body from the blocks
+  above. Duplicating the airport entry is the quickest start.
 
 ## Site-Wide Settings
 
@@ -121,7 +132,7 @@ removed from the accreditation band.
   (Settings > LinkedIn Feed). No third-party feed service is needed.
 - YouTube or other social URLs if wanted (only LinkedIn supplied), cookie
   consent script, analytics IDs, stats figures decision.
-- Real case study copy; the three entries carry the design's titles and photos only.
+- Case study copy for Royal Liverpool University Hospital, Everton FC and Clatterbridge Cancer Centre; those three still carry the design's titles and photos only. Liverpool John Lennon Airport is real (client doc and photos, 1 Dec 2026, `uploads/cb-seed/seed-case-studies.php`).
 - Copy for the five new service pages and the pre-existing ones.
 
 ## Seeding
