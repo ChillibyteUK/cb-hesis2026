@@ -115,12 +115,12 @@ removed from the accreditation band.
 
 - Accreditation marks: the client is checking them all. Cyber Essentials is now
   the Cyber Essentials Certified Plus badge, cut out from a screenshot the
-  client sent on 10 Nov 2026 (125 x 150px, `uploads/cb-seed/ce-plus.php`);
+  client sent on 10 Nov 2026 (125 x 150px, `~/DevKinsta/private/hesis-seed/ce-plus.php`);
   the original artwork from their IASME / certification-body portal would be
   better. The client's attached marks
   arrived 9 Nov 2026 (REFCOM F-Gas Certification, SSIP Accredited, LPCB with
   the UKAS mark, and a new F-Gas Register badge) and replaced ours in the band
-  via `uploads/cb-seed/logos-nov.php`; they are small files (106 to 155px
+  via `~/DevKinsta/private/hesis-seed/logos-nov.php`; they are small files (106 to 155px
   wide, fine at the band's 48px height but soft on retina), so higher-res
   versions would be welcome. FIA, BAFE, Gas Safe and dhf are still the
   bodies' corporate logos pending member versions. Sources for the rest: five
@@ -132,12 +132,12 @@ removed from the accreditation band.
   (Settings > LinkedIn Feed). No third-party feed service is needed.
 - YouTube or other social URLs if wanted (only LinkedIn supplied), cookie
   consent script, analytics IDs, stats figures decision.
-- Case study copy for Royal Liverpool University Hospital, Everton FC and Clatterbridge Cancer Centre; those three still carry the design's titles and photos only. Liverpool John Lennon Airport is real (client doc and photos, 1 Dec 2026, `uploads/cb-seed/seed-case-studies.php`).
+- Case study copy for Royal Liverpool University Hospital, Everton FC and Clatterbridge Cancer Centre; those three still carry the design's titles and photos only. Liverpool John Lennon Airport is real (client doc and photos, 1 Dec 2026, `~/DevKinsta/private/hesis-seed/seed-case-studies.php`).
 - Copy for the five new service pages and the pre-existing ones.
 
 ## Seeding
 
-`wp-content/uploads/cb-seed/seed-native.php` (outside the theme, not committed)
+`~/DevKinsta/private/hesis-seed/seed-native.php` (outside the theme, not committed)
 built the local homepage, pages, sectors, services, case studies, menus and
 options; `gen-blocks.php` alongside it generated the blocks through the builder.
 Both are idempotent (`wp eval-file`).
