@@ -88,6 +88,19 @@ Added for the About page (9 Nov 2026):
 - **CB Timeline** - kicker, heading, intro, repeater of milestones (year, title, description) on a navy band along a rule; vertical on phones.
 - **CB Link Cards** - kicker, heading, intro, repeater of cards (title, text, link) as white cards on grey with an arrow link. Signposting to other pages.
 
+Meet the Team (3 Dec 2026):
+
+- **CB Team** - optional kicker, heading and intro, then a repeater of members
+  (photo, name, role, bio, LinkedIn URL) as a three-up grid of grey cards. The
+  photo is a circle; with none set the card shows the person's initials on
+  navy, so the page works before headshots arrive. The link reads "Connect
+  with {first name}". Content came from the client's "Meet the team page.docx"
+  (`~/DevKinsta/private/hesis-seed/seed-team.php`, which keeps any photos
+  already chosen in the editor).
+- Primary nav: About is a dropdown (About us, Meet the Team). Dropdown parents
+  in this theme are toggles, not links, so the parent page must be repeated as
+  the first child or it drops out of the menu.
+
 Case studies (1 Dec 2026):
 
 - A single case study (`single-case_study.php`) prints its own short hero:
@@ -132,6 +145,7 @@ removed from the accreditation band.
   (Settings > LinkedIn Feed). No third-party feed service is needed.
 - YouTube or other social URLs if wanted (only LinkedIn supplied), cookie
   consent script, analytics IDs, stats figures decision.
+- Team headshots (client offered placeholders ahead of a photoshoot); square crops work best. Also to confirm: Barry Juggins and Sean Carroll are both listed as Managing Director, and Daniel Sawyer's LinkedIn was flagged as out of date but is linked.
 - Case study copy for Royal Liverpool University Hospital, Everton FC and Clatterbridge Cancer Centre; those three still carry the design's titles and photos only. Liverpool John Lennon Airport is real (client doc and photos, 1 Dec 2026, `~/DevKinsta/private/hesis-seed/seed-case-studies.php`).
 - Copy for the five new service pages and the pre-existing ones.
 

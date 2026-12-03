@@ -1,0 +1,128 @@
+{
+	"title": "CB Team",
+	"color_support": false,
+	"fields": [
+		{
+			"label": "Kicker",
+			"type": "text",
+			"help": "",
+			"width": 50,
+			"options": "",
+			"textarea_style": "paragraph",
+			"link_target": false,
+			"name": "kicker",
+			"snake": "kicker",
+			"sub_fields": [],
+			"repeater_layout": "row",
+			"post_type_slug": "",
+			"field_key": "field_ctgtkfgq59",
+			"conditional_logic": [],
+			"allowed_extensions": "",
+			"enable_focal_point": false,
+			"enable_aspect_ratio": false
+		},
+		{
+			"label": "Heading",
+			"type": "text",
+			"help": "",
+			"width": 50,
+			"options": "",
+			"textarea_style": "paragraph",
+			"link_target": false,
+			"name": "heading",
+			"snake": "heading",
+			"sub_fields": [],
+			"repeater_layout": "row",
+			"post_type_slug": "",
+			"field_key": "field_a4endlj7my",
+			"conditional_logic": [],
+			"allowed_extensions": "",
+			"enable_focal_point": false,
+			"enable_aspect_ratio": false
+		},
+		{
+			"label": "Intro",
+			"type": "textarea",
+			"help": "",
+			"width": 100,
+			"options": "",
+			"textarea_style": "paragraph",
+			"link_target": false,
+			"name": "intro",
+			"snake": "intro",
+			"sub_fields": [],
+			"repeater_layout": "row",
+			"post_type_slug": "",
+			"field_key": "field_tnpdsuv1ug",
+			"conditional_logic": [],
+			"allowed_extensions": "",
+			"enable_focal_point": false,
+			"enable_aspect_ratio": false
+		},
+		{
+			"label": "Members",
+			"type": "repeater",
+			"help": "One row per person. A square headshot works best; without one the card shows their initials.",
+			"width": 100,
+			"options": "",
+			"textarea_style": "paragraph",
+			"link_target": false,
+			"name": "members",
+			"snake": "members",
+			"sub_fields": [
+				{
+					"label": "Photo",
+					"type": "image",
+					"mime_types": "",
+					"link_target": false,
+					"options": "",
+					"name": "photo",
+					"snake": "photo"
+				},
+				{
+					"label": "Name",
+					"type": "text",
+					"mime_types": "",
+					"link_target": false,
+					"options": "",
+					"name": "name",
+					"snake": "name"
+				},
+				{
+					"label": "Role",
+					"type": "text",
+					"mime_types": "",
+					"link_target": false,
+					"options": "",
+					"name": "role",
+					"snake": "role"
+				},
+				{
+					"label": "Bio",
+					"type": "textarea",
+					"mime_types": "",
+					"link_target": false,
+					"options": "",
+					"name": "bio",
+					"snake": "bio"
+				},
+				{
+					"label": "LinkedIn URL",
+					"type": "text",
+					"mime_types": "",
+					"link_target": false,
+					"options": "",
+					"name": "linkedinUrl",
+					"snake": "linkedin_url"
+				}
+			],
+			"repeater_layout": "column",
+			"post_type_slug": "",
+			"field_key": "field_seaurxgf14",
+			"conditional_logic": [],
+			"allowed_extensions": "",
+			"enable_focal_point": false,
+			"enable_aspect_ratio": false
+		}
+	]
+}
