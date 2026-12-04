@@ -70,6 +70,10 @@
 			"type": "string",
 			"default": "Right"
 		},
+		"imageStyle": {
+			"type": "string",
+			"default": "Circle"
+		},
 		"dotRing": {
 			"type": "boolean",
 			"default": false

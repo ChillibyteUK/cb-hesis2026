@@ -2531,6 +2531,81 @@ article h2[id] {
 		}
 }
 
+/* Layout: Grid. Every mark in colour on a white card with its name, for the
+   Accreditations page. Two, three then six across so 18 marks fill each row. */
+.accreditations-grid {
+	background: var(--col-grey-50);
+}
+
+/* A hero's curve is drawn in the page background; match this section's tint
+   when it follows one, so no white lens shows between the two. */
+.curve-bottom:has(+ .accreditations-grid)::after {
+	background-color: var(--col-grey-50);
+}
+
+.accreditations-grid__label {
+	display: block;
+	margin: 0 0 1.5rem;
+}
+
+.accreditations-grid__list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.accreditations-grid__item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	padding: 1.5rem 1rem 1.25rem;
+	border-radius: var(--radius-lg);
+	background: var(--col-white);
+	box-shadow: var(--shadow-sm);
+	text-align: center;
+}
+
+.accreditations-grid__mark {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 5rem;
+}
+
+.accreditations-grid__mark img {
+		display: block;
+		width: auto;
+		max-width: 100%;
+		height: auto;
+		max-height: 100%;
+		object-fit: contain;
+	}
+
+.accreditations-grid__name {
+	color: var(--col-ink);
+	font-size: var(--fs-small);
+	font-weight: var(--fw-600);
+	line-height: 1.3;
+}
+
+@media (min-width: 576px) {
+	.accreditations-grid__list {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.25rem;
+	}
+}
+
+@media (min-width: 1100px) {
+	.accreditations-grid__list {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+}
+
 /* --- src/blocks/cb-case-studies.css --- */
 /* =========================
    CB CASE STUDIES
@@ -2922,6 +2997,38 @@ article h2[id] {
 		line-height: 1.5;
 	}
 
+/* Image Style: Logo. The whole image on a white panel, for a partner logo. */
+.image-text__logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: min(100%, 28rem);
+	margin-inline: auto;
+	padding: clamp(2rem, 5vw, 3.5rem);
+	border: 1px solid var(--col-grey-100);
+	border-radius: var(--radius-lg);
+	background: var(--col-white);
+	box-shadow: var(--shadow-lg);
+}
+.image-text__logo img {
+		display: block;
+		width: auto;
+		max-width: 100%;
+		height: auto;
+		max-height: 12rem;
+		object-fit: contain;
+	}
+
+@media (min-width: 992px) {
+	.image-text__logo {
+		margin-inline: auto 0;
+	}
+
+	.image-text--image-left .image-text__logo {
+		margin-inline: 0 auto;
+	}
+}
+
 /* --- src/blocks/cb-link-cards.css --- */
 /* =========================
    CB LINK CARDS
@@ -2948,7 +3055,13 @@ article h2[id] {
 	list-style: none;
 }
 
+/* Straight after a hero, tint its curve to match so no white lens shows. */
+.curve-bottom:has(+ .link-cards)::after {
+	background-color: var(--col-grey-50);
+}
+
 .link-card {
+	position: relative;
 	display: flex;
 	flex-direction: column;
 	gap: 0.75rem;
@@ -2979,9 +3092,36 @@ article h2[id] {
 	}
 
 .link-card__link {
+	/* Block, not the text-link's inline-flex, so a long label wraps as text
+	   and the arrow stays beside its last word. */
+	display: block;
 	margin-top: auto;
 	padding-top: 0.5rem;
 }
+
+.link-card__link .arrow {
+		display: inline-block;
+		margin-left: 0.3em;
+		vertical-align: -0.05em;
+	}
+
+/* Stretch the link over the card so the whole card is clickable. */
+
+.link-card__link::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		border-radius: var(--radius-lg);
+	}
+
+.link-card__link:focus-visible {
+		outline: none;
+	}
+
+.link-card__link:focus-visible::after {
+		outline: 2px solid var(--col-navy);
+		outline-offset: 2px;
+	}
 
 /* --- src/blocks/cb-linkedin.css --- */
 /* =========================

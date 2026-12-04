@@ -126,3 +126,36 @@
 		line-height: 1.5;
 	}
 }
+
+/* Image Style: Logo. The whole image on a white panel, for a partner logo. */
+.image-text__logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: min(100%, 28rem);
+	margin-inline: auto;
+	padding: clamp(2rem, 5vw, 3.5rem);
+	border: 1px solid var(--col-grey-100);
+	border-radius: var(--radius-lg);
+	background: var(--col-white);
+	box-shadow: var(--shadow-lg);
+
+	& img {
+		display: block;
+		width: auto;
+		max-width: 100%;
+		height: auto;
+		max-height: 12rem;
+		object-fit: contain;
+	}
+}
+
+@media (min-width: 992px) {
+	.image-text__logo {
+		margin-inline: auto 0;
+	}
+
+	.image-text--image-left .image-text__logo {
+		margin-inline: 0 auto;
+	}
+}

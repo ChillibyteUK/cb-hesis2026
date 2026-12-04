@@ -23,7 +23,13 @@
 	list-style: none;
 }
 
+/* Straight after a hero, tint its curve to match so no white lens shows. */
+.curve-bottom:has(+ .link-cards)::after {
+	background-color: var(--col-grey-50);
+}
+
 .link-card {
+	position: relative;
 	display: flex;
 	flex-direction: column;
 	gap: 0.75rem;
@@ -54,6 +60,32 @@
 }
 
 .link-card__link {
+	/* Block, not the text-link's inline-flex, so a long label wraps as text
+	   and the arrow stays beside its last word. */
+	display: block;
 	margin-top: auto;
 	padding-top: 0.5rem;
+
+	& .arrow {
+		display: inline-block;
+		margin-left: 0.3em;
+		vertical-align: -0.05em;
+	}
+
+	/* Stretch the link over the card so the whole card is clickable. */
+	&::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		border-radius: var(--radius-lg);
+	}
+
+	&:focus-visible {
+		outline: none;
+	}
+
+	&:focus-visible::after {
+		outline: 2px solid var(--col-navy);
+		outline-offset: 2px;
+	}
 }

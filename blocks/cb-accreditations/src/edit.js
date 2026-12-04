@@ -1,12 +1,12 @@
 import { __ } from '@wordpress/i18n';
 import { useBlockProps, MediaUpload, MediaUploadCheck } from '@wordpress/block-editor';
-import { TextControl, ToggleControl, Button } from '@wordpress/components';
+import { TextControl, RadioControl, ToggleControl, Button } from '@wordpress/components';
 import { useSelect } from '@wordpress/data';
 import { store as coreStore } from '@wordpress/core-data';
 import EditorBlockShell from '../../_shared/EditorBlockShell';
 
 export default function Edit( { attributes, setAttributes, clientId } ) {
-	const { label, logos, scrollContinuously, bottomCurve } = attributes;
+	const { label, logos, layout, scrollContinuously, bottomCurve } = attributes;
 	const blockProps = useBlockProps( { className: 'container cb-hesis2026-editor-block' } );
 
 	const logosMedia = useSelect(
@@ -56,6 +56,16 @@ export default function Edit( { attributes, setAttributes, clientId } ) {
 					/>
 				</MediaUploadCheck>
 			</div>
+			<RadioControl
+				label={ __( 'Layout', 'cb-hesis2026' ) }
+				selected={ layout }
+				options={ [
+					{ label: 'Band', value: 'Band' },
+					{ label: 'Grid', value: 'Grid' },
+				] }
+				onChange={ ( value ) => setAttributes( { layout: value } ) }
+				help={ __( 'Band is the dark strip under a hero. Grid shows every logo in colour on a white card with its name (the image caption, or its title), for the Accreditations page. The two toggles below apply to Band only.', 'cb-hesis2026' ) }
+			/>
 			<div style={ { display: 'flex', flexWrap: 'wrap', gap: '12px' } }>
 				<div style={ { flex: '50 1 0%' } }>
 			<ToggleControl

@@ -101,6 +101,34 @@ Meet the Team (3 Dec 2026):
   in this theme are toggles, not links, so the parent page must be repeated as
   the first child or it drops out of the menu.
 
+Sectors overview and Accreditations (4 Dec 2026):
+
+- **Sectors page** - hero, CB Link Cards (one card per sector linking to its
+  Sector page; link text "Explore {sector}"), CB CTA "Don't see your sector?".
+  Copy from the client's "Sector overview page.docx".
+- **Accreditations page** - hero, CB Accreditations with Layout: Grid, CB Image
+  Text with Image Style: Logo for the Honeywell Fire Platinum Partner feature,
+  CB CTA. Copy from "Accreditations content.docx". Its "Technology partners"
+  section is not built: the document marks the logo list as andwis F&S's, for
+  HESIS to confirm.
+- **CB Accreditations, Layout: Grid** - every logo in colour on a white card
+  with its name under it (the image's caption, else its title), 2 / 3 / 6
+  across. The homepage band keeps Layout: Band.
+- **CB Image Text, Image Style: Logo** - the main image whole on a white panel
+  instead of a circle; extra circles and dot ring are left out.
+- **CB Link Cards** - the whole card is now the link target, and a hero curve
+  directly above takes the section's grey.
+- The grid needs colour marks; the band's ISO 9001, ISO 45001, CHAS,
+  SafeContractor, NICEIC and Gas Safe files are white-on-transparent for the
+  dark band and vanish on white. So the Accreditations page has its own colour
+  versions of those (titled "..., colour" in the media library), plus ISO 14001
+  and the dhf lockup with strapline. Do not put the colour ones in the band or
+  the white ones in the grid.
+- Primary nav: Sectors dropdown starts with "All sectors"; About dropdown gains
+  "Accreditations".
+- Seeded by `~/DevKinsta/private/hesis-seed/seed-sectors-accreditations.php`
+  (logo files in `dec4/` beside it).
+
 Case studies (1 Dec 2026):
 
 - A single case study (`single-case_study.php`) prints its own short hero:
@@ -139,6 +167,18 @@ removed from the accreditation band.
   bodies' corporate logos pending member versions. Sources for the rest: five
   from the design file, NICEIC Approved Contractor from the scheme rules PDF,
   NSI Gold from nsi.org.uk, the others from the bodies' public sites.
+- Accreditations page logos (4 Dec 2026): the client pointed us at the brochure
+  InDesign package for logos, but it only holds dhf, REFCOM, SSIP, NSI Gold,
+  plain Cyber Essentials and the Honeywell Platinum lockup. REFCOM and SSIP
+  were replaced with the brochure's sharper files (same attachments, so the
+  band too). The colour ISO 45001 / 14001 / 9001, CHAS, SafeContractor, NICEIC
+  and Gas Safe marks were cut from the small composite image in the Word
+  document (about 110px originals, doubled), so originals are wanted for all
+  seven. ISO does not license its own logo to certified companies; the
+  certification body's marks would be the correct ones. ISO 14001 is on the
+  Accreditations page but not in the homepage band (no white version).
+- Technology partners for the Accreditations page: HESIS to confirm the list
+  and supply logos.
 - LinkedIn: the `cbp-linkedin-feed` plugin is installed and the block reads
   from it. It goes live once Chillibyte's LinkedIn app is approved for the
   Community Management API and a HESIS Page Super Admin clicks Connect

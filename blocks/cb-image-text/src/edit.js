@@ -4,7 +4,7 @@ import { TextControl, RadioControl, ToggleControl, Button } from '@wordpress/com
 import EditorBlockShell from '../../_shared/EditorBlockShell';
 
 export default function Edit( { attributes, setAttributes, clientId } ) {
-	const { kicker, heading, body, ctaText, ctaUrl, ctaTarget, mainImageId, mainImageUrl, mainImageAlt, secondaryImageId, secondaryImageUrl, secondaryImageAlt, thirdImageId, thirdImageUrl, thirdImageAlt, imagePosition, dotRing } = attributes;
+	const { kicker, heading, body, ctaText, ctaUrl, ctaTarget, mainImageId, mainImageUrl, mainImageAlt, secondaryImageId, secondaryImageUrl, secondaryImageAlt, thirdImageId, thirdImageUrl, thirdImageAlt, imagePosition, imageStyle, dotRing } = attributes;
 	const blockProps = useBlockProps( { className: 'container cb-hesis2026-editor-block' } );
 
 	return (
@@ -159,6 +159,18 @@ export default function Edit( { attributes, setAttributes, clientId } ) {
 				</div>
 			</div>
 			<div style={ { display: 'flex', flexWrap: 'wrap', gap: '12px' } }>
+				<div style={ { flex: '50 1 0%' } }>
+			<RadioControl
+				label={ __( 'Image Style', 'cb-hesis2026' ) }
+				selected={ imageStyle }
+				options={ [
+					{ label: 'Circle', value: 'Circle' },
+					{ label: 'Logo', value: 'Logo' },
+				] }
+				onChange={ ( value ) => setAttributes( { imageStyle: value } ) }
+				help={ __( 'Circle crops a photo to a circle. Logo shows the whole main image, uncropped, on a white panel (a partner logo, say); the extra circles and dot ring are left out.', 'cb-hesis2026' ) }
+			/>
+				</div>
 				<div style={ { flex: '50 1 0%' } }>
 			<ToggleControl
 				label={ __( 'Dot Ring', 'cb-hesis2026' ) }
