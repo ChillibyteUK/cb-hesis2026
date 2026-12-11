@@ -101,6 +101,23 @@ Meet the Team (3 Dec 2026):
   in this theme are toggles, not links, so the parent page must be repeated as
   the first child or it drops out of the menu.
 
+Culture & Values (11 Dec 2026):
+
+- `/about/culture-values/` (the holding page under About), from the client's
+  "Culture and values page content V2.docx". No new blocks: hero, CB Image Text
+  (People like us), CB Link Cards without links (Our brand compass: vision,
+  mission, values), CB Stats spelling E / P / I / C with the four values as
+  labels, CB Image Text x2 (Giving back with the three-circle cluster,
+  Sustainability linking out to andwis.com in a new tab), CB CTA to Careers.
+- No photos were supplied. The image slots use three marked placeholders in
+  the media library, "Placeholder photo (light / navy / cream)". Replace them
+  in each CB Image Text block; the client suggested several photos for Giving
+  back (Maggie's, Easter egg donations, cycling and abseiling fundraisers,
+  Christmas toy drive), which is why that block has three circles.
+- Primary nav: second in the About dropdown.
+- Seeded by `~/DevKinsta/private/hesis-seed/seed-culture.php` (placeholders in
+  `dec11/`; a re-run keeps any real photo chosen since).
+
 Sectors overview and Accreditations (4 Dec 2026):
 
 - **Sectors page** - hero, CB Link Cards (one card per sector linking to its
@@ -177,6 +194,8 @@ removed from the accreditation band.
   seven. ISO does not license its own logo to certified companies; the
   certification body's marks would be the correct ones. ISO 14001 is on the
   Accreditations page but not in the homepage band (no white version).
+- Culture & Values photos: one for People like us, up to three for Giving
+  back, one for Sustainability. Square crops work best (they sit in circles).
 - Technology partners for the Accreditations page: HESIS to confirm the list
   and supply logos.
 - LinkedIn: the `cbp-linkedin-feed` plugin is installed and the block reads
